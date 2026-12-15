@@ -161,6 +161,9 @@ dependencies {
     // Testing Dependencies
     testImplementation libs.junit.jupiter.api
     testRuntimeOnly libs.junit.jupiter.engine
+    // Aligns the JUnit Platform launcher with JUnit 6; Gradle 8.x otherwise
+    // injects its own older launcher, which breaks test discovery
+    testRuntimeOnly libs.junit.platform.launcher
     testImplementation libs.mockito.core
 }
 
